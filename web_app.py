@@ -49,7 +49,8 @@ col1, col2 = st.columns([1, 5])
 with col1:
     st.image("icon.ico", width=70)
 with col2:
-    st.markdown("<h1 style='color:#4B0082;'>AnshTech Smart PDF Builder</h1>", unsafe_allow_html=True)
+    st.markdown("<h1 style='color:#4B0082;'>AnshTech Smart PDF Builder v2</h1>", unsafe_allow_html=True)
+
 
 st.write("Create professional AI-powered certificates and PDFs — accessible on any device!")
 
